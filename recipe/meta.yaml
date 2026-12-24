@@ -4,7 +4,7 @@
 
 package:
   name: r-theft
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: cedacaa5de1002c8427976c9b90e8221e71bd68da772b4d12f572cd66b590163
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
